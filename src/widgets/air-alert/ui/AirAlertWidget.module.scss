@@ -98,25 +98,27 @@
   display: flex;
   min-width: 0;
   align-items: flex-start;
-  gap: 10px;
   color: inherit;
 }
 
 .air-alert-widget__threat-marker {
-  margin-top: 6px;
+  margin: 6px 10px 0 0;
 }
 
 .air-alert-widget__threat-content {
   display: flex;
   min-width: 0;
   flex-direction: column;
-  gap: 3px;
 }
 
 .air-alert-widget__threat-timing {
   display: flex;
   flex-wrap: wrap;
-  column-gap: 10px;
+  margin-top: 5px;
+}
+
+.air-alert-widget__threat-time + .air-alert-widget__threat-time {
+  margin-left: 10px;
 }
 
 .air-alert-widget__threat-label {

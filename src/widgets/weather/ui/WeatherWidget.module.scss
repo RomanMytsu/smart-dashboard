@@ -51,7 +51,7 @@
 .weather-widget__temperature {
   margin: 0;
   color: var(--color-text);
-  font-size: 33px;
+  font-size: 40px;
   font-weight: 600;
   line-height: 1;
   white-space: nowrap;
@@ -333,26 +333,42 @@
 }
 
 @media (max-height: 640px) and (min-width: 721px) {
+  .weather-widget__content {
+    align-self: stretch;
+    min-height: 0;
+    overflow-y: auto;
+  }
+
+  .weather-widget__body {
+    height: auto;
+    min-height: 100%;
+  }
+
   .weather-widget__current {
-    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
     gap: 8px;
   }
 
+  .weather-widget__metrics {
+    gap: 2px;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+
   .weather-widget__condition {
-    font-size: 12px;
-    line-height: 1.2;
+    font-size: 16px;
+    line-height: 1.15;
   }
 
   .weather-widget__metrics dt {
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .weather-widget__metrics dd {
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .weather-widget__metric--feels-like dd {
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .weather-widget__forecast {
