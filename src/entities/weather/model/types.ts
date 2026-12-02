@@ -72,8 +72,6 @@ export type WeatherState =
   | { status: 'stale'; data: WeatherData; error: WeatherError }
   | { status: 'error'; data: null; error: WeatherError }
 
-export type WeatherIconKind = 'cloud'
-
 export type WeatherDiagnosticStage =
   | 'request-ready'
   | 'fetching'

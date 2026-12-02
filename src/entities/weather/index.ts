@@ -10,7 +10,6 @@ export type {
   WeatherErrorKind,
   WeatherDiagnosticResult,
   WeatherDiagnosticStage,
-  WeatherIconKind,
   WeatherRequestDiagnostic,
   WeatherState,
   WeatherUnits,

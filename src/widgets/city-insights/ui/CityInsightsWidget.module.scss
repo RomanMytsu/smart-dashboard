@@ -79,8 +79,7 @@
 }
 
 .city-insights__detail,
-.city-insights__note,
-.city-insights__source {
+.city-insights__note {
   margin: 0;
   color: var(--color-text-muted);
   font-size: $font-size-caption;
@@ -89,11 +88,6 @@
 
 .city-insights__note {
   margin-top: 3px;
-}
-
-.city-insights__source {
-  margin-top: 6px;
-  font-size: 10px;
 }
 
 .city-insights__badge--good { color: var(--color-success); }

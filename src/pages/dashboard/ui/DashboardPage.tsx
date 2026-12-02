@@ -11,20 +11,25 @@ export function DashboardPage() {
       <header className={styles["dashboard-page__header"]}>
         <div className={styles["dashboard-page__brand"]}>
           <span aria-hidden="true" className={styles["dashboard-page__mark"]}>
-            K
+            H
           </span>
           <div>
-            <h1 className={styles["dashboard-page__title"]}>Домашняя станция</h1>
+            <h1 className={styles["dashboard-page__title"]}>
+              Домашняя станция
+            </h1>
           </div>
         </div>
       </header>
-
       <section
         aria-label="Информация о городе"
         className={styles["dashboard-page__grid"]}
       >
         <ClockWidget />
-        <WeatherWidget diagnostic={weather.diagnostic} refresh={weather.refresh} state={weather.state} />
+        <WeatherWidget
+          diagnostic={weather.diagnostic}
+          refresh={weather.refresh}
+          state={weather.state}
+        />
         <AirAlertWidget />
         <CityInsightsWidget weatherState={weather.state} />
       </section>

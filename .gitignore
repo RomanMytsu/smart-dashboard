@@ -12,10 +12,10 @@ node_modules/
 dist/
 dist-ssr
 .vercel/
+.playwright-mcp/
 
 # Environment files and local secrets
-.env
-.env.*
+.env*
 !.env.example
 .dev.vars
 .dev.vars.*
@@ -37,6 +37,3 @@ ehthumbs.db
 *.njsproj
 *.sln
 *.sw?
-
-.vercel
-.env*

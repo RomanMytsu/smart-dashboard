@@ -176,7 +176,7 @@ function WeatherDetails({ state, refresh }: { state: WeatherState; refresh: () =
         </div>
         <dl className={styles['weather-widget__metrics']}>
           <div className={styles['weather-widget__metric--feels-like']}>
-            <dt>Ощущается как</dt>
+            <dt>Ощущается</dt>
             <dd>{formatTemperature(data.current.apparentTemperatureCelsius)}</dd>
           </div>
           <div>
